@@ -1,5 +1,5 @@
-Autores: Luis Garcia Marquez y Arnau Barrera Martin
-Assignatura: AplicaCIONS Web
+Autores: Luis Garcia Marquez 
+Assignatura: Aplicacions Web
 
 
 1. Eines de Google
