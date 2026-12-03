@@ -39,7 +39,7 @@ SMTP          smtp.gmail.com         587       STARTTLS
    5. Comprovacions del correu
 
 Prova                                                Resultat esperat                                 Resultat
-Enviar un correu amb «puig» a l'assumpte             Rebre'l amb l'etiqueta institut                  Correcte
+Enviar un correu amb puig a l'assumpte             Rebre'l amb l'etiqueta institut                  Correcte
 Enviar un correu amb «publicitat»                    No apareix a la safata d'entrada                 Correcte
 Rebre un correu d'un professor                       Marcat com a important                           Correcte
 Enviar un correu entre dos comptes i respondre       El correu i la resposta arriben                  Fet
@@ -60,13 +60,13 @@ Received: indica els servidors pels quals ha passat el correu.
 
 7. Viatge de set dies — Google Maps
 
-Enllaç a la ruta: PON AQUI EL ENLACE DEL MAPS ARNAU
+Enllaç a la ruta: https://maps.app.goo.gl/UwzmNEWAexrEMoiV8
 
 La ruta del viatge ha de mostrar un itinerari de set dies, amb les parades, el transport utilitzat i el trajecte de tornada.
 
 8. Pressupost del viatge
    https://docs.google.com/spreadsheets/d/1XlBowSKkpZi3QlQ3AS8trpR7yEu5Y1Ea6CgD_q7uZls/edit?usp=sharing
 
-   
-
+9.Calendari del nostre viatge:
+Hem creat un calendari a Google Calendar amb el nostre nom. Després, hi hem afegit els esdeveniments d'un viatge de 7 dies, indicant les dates, les activitats i les ubicacions. També hem après a afegir recordatoris, convidar persones i compartir el calendari.
 
